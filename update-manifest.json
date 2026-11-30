@@ -1,6 +1,6 @@
 {
-  "latest": "0.64.16",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.64.16/pinclock-0.64.16.tar.gz",
-  "sha256": "587fb3e0068ea00ef5f4c1d766409b6d79d14c0947f5b43eba8dbfa7275fe33d",
-  "changelog": "Allied, Ami, arkon"
+  "latest": "0.64.17",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.64.17/pinclock-0.64.17.tar.gz",
+  "sha256": "2ba00ac4cf1024e0a4489289ce475f956c57757ea4a6cb19109666821207f42b",
+  "changelog": "Allied, Ami, arkon. One QR"
 }
