@@ -1,6 +1,6 @@
 {
-  "latest": "0.64.20",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.64.20/pinclock-0.64.20.tar.gz",
-  "sha256": "d054ac0f68ae56a73ec4ef29c50ef1de4bd1c1569966322f770e5e5d82ede4ab",
-  "changelog": "Dual QR again"
+  "latest": "0.65.3",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.65.3/pinclock-0.65.3.tar.gz",
+  "sha256": "3c057eaa1245392095207a45ef4b820f8210079af5f0272ab137926dc42e0401",
+  "changelog": "Updated WPC Titles"
 }
