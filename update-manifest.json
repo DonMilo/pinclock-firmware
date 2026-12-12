@@ -1,6 +1,6 @@
 {
-  "latest": "0.65.4",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.65.4/pinclock-0.65.4.tar.gz",
-  "sha256": "6c156e81282f5be38478fd956cbbb25eddf1fac427c3734a5d50ba876dead657",
-  "changelog": "Step 1/2 QR Codes, Updated WPC content"
+  "latest": "0.65.5",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.65.5/pinclock-0.65.5.tar.gz",
+  "sha256": "f11e11286744861d56dafa43cacf0fa9f9cdd4e0aa38a1f727032fd5794cbc88",
+  "changelog": "Step 1/2 QR Codes, Updated WPC content, Log Wifi Issues"
 }
