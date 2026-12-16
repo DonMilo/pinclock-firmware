@@ -1,6 +1,6 @@
 {
-  "latest": "0.65.9",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.65.9/pinclock-0.65.9.tar.gz",
-  "sha256": "7b69a5f61d043442de33ecc3ff053930569078240f51bb40633baa13ea975e13",
-  "changelog": "Step 1/2 QR Codes, Updated WPC content, Log Wifi Issues, Missing thumbnails, Expanded Playlists, Red X playlist Remove"
+  "latest": "0.66.2",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.66.2/pinclock-0.66.2.tar.gz",
+  "sha256": "2edf6d1c2f149115a52f20c931889932330f121090ae22769945949f6cbf2aee",
+  "changelog": "Auto Update"
 }
