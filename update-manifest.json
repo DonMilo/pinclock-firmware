@@ -1,6 +1,6 @@
 {
-  "latest": "0.66.3",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.66.3/pinclock-0.66.3.tar.gz",
-  "sha256": "2106c04568035eca0c09878b7e9cf915ab31359bbc791db19e03a65553f297ca",
-  "changelog": "Rotate 90"
+  "latest": "0.66.14",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.66.14/pinclock-0.66.14.tar.gz",
+  "sha256": "f98abcd1a95830a59b6759303073006f752283f349c16cfb22e3ffa57d5235db",
+  "changelog": "EM/SS default, Improved DMD, History"
 }
