@@ -1,6 +1,6 @@
 {
-  "latest": "0.66.16",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.66.16/pinclock-0.66.16.tar.gz",
-  "sha256": "c5b5a2c3d0a4fd48e5d40b847c7376f6872ffcc43758293d8fff0a18d44d0473",
-  "changelog": "Generic GTB"
+  "latest": "0.66.20",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.66.20/pinclock-0.66.20.tar.gz",
+  "sha256": "79df7870dac1be005ab515203e6d503ed68e4ca8f64a97a0a7bdfa6f4f205359",
+  "changelog": "No DM -> Github"
 }
