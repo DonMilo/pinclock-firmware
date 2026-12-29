@@ -1,6 +1,6 @@
 {
-  "latest": "0.66.20",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.66.20/pinclock-0.66.20.tar.gz",
-  "sha256": "79df7870dac1be005ab515203e6d503ed68e4ca8f64a97a0a7bdfa6f4f205359",
-  "changelog": "No DM -> Github"
+  "latest": "0.67.4",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.67.4/pinclock-0.67.4.tar.gz",
+  "sha256": "00dc00f3f49ba877c1f156aab35299b1d998c88a6ccb746d91504d02dcec7502",
+  "changelog": "AutoUpdate Content, Remote management: health, reboot, update and messages from log.php"
 }
