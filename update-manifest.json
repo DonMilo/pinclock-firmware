@@ -1,6 +1,6 @@
 {
-  "latest": "0.67.14",
-  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.67.14/pinclock-0.67.14.tar.gz",
-  "sha256": "4544005c3abfa20b2c3cdef026ceb79e52a9bb5995b4a500f43f2a751ea78ed7",
-  "changelog": "New: Both - DMD and EM/SS take turns, score reels roll smoothly again, EM/SS starts with a simpler clock, remembers one WiFi network"
+  "latest": "0.67.16",
+  "url": "https://github.com/DonMilo/pinclock-firmware/releases/download/v0.67.16/pinclock-0.67.16.tar.gz",
+  "sha256": "65f8c21750c864b92dfb9c16e2e4e30e3eb70a91a480a7d83c436e524eeaacca",
+  "changelog": "Clearer setup screen with easier to scan QR codes, score reels pause on each number, Both - DMD and EM/SS take turns"
 }
